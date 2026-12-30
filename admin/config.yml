@@ -1,0 +1,31 @@
+backend:
+  name: turbo-github
+  branch: main
+  turbo_site_id: REPLACE_WITH_TURBO_SITE_ID
+locale: zh_Hans
+media_folder: images/uploads
+public_folder: /images/uploads
+collections:
+  - name: catalog
+    label: 产品管理
+    files:
+      - name: products
+        label: 产品列表
+        file: data/products.json
+        format: json
+        fields:
+          - label: 产品
+            name: products
+            widget: list
+            summary: "{{fields.title}} · {{fields.category}}"
+            fields:
+              - {label: 产品型号或唯一编号, name: id, widget: string}
+              - {label: 产品名称, name: title, widget: string}
+              - {label: 分类, name: category, widget: string, hint: "例如：沙发、休闲椅、软床、餐桌椅、茶几、其他。新增分类会自动显示。"}
+              - {label: 产品图片, name: image, widget: image, required: false}
+              - {label: 产品介绍, name: description, widget: text, required: false}
+              - label: 规格参数
+                name: specs
+                widget: list
+                required: false
+                field: {label: 参数, name: spec, widget: string, hint: "例如：尺寸：200 × 90 cm"}
