@@ -1,0 +1,10 @@
+{
+  "products": [
+    {"id":"DEMO-01","title":"布艺沙发（示例）","category":"沙发","description":"示例产品，仅用于展示画册布局。正式型号和参数以上传资料为准。","specs":["材质：布艺（示例）","尺寸：待补充"],"image":""},
+    {"id":"DEMO-02","title":"休闲摇椅（示例）","category":"休闲椅","description":"示例产品，正式图片和型号待上传。","specs":["材质：待补充","尺寸：待补充"],"image":""},
+    {"id":"DEMO-03","title":"软包床（示例）","category":"软床","description":"示例产品，用于展示详情页。","specs":["材质：待补充","尺寸：待补充"],"image":""},
+    {"id":"DEMO-04","title":"餐桌椅组合（示例）","category":"餐桌椅","description":"示例产品，正式图片和型号待上传。","specs":["材质：待补充","尺寸：待补充"],"image":""},
+    {"id":"DEMO-05","title":"木质茶几（示例）","category":"茶几","description":"示例产品，用于展示分类。","specs":["材质：木质（示例）","尺寸：待补充"],"image":""},
+    {"id":"DEMO-06","title":"收纳边柜（示例）","category":"其他","description":"示例产品，正式资料待上传。","specs":["材质：待补充","尺寸：待补充"],"image":""}
+  ]
+}
