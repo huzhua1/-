@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>家具产品目录</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <p class="eyebrow"><span></span> 家居选品画册</p>
+      <h1>家具产品目录</h1>
+      <p class="subtitle">挑选适合您空间的家具</p>
+    </header>
+    <div class="search-wrap" role="search">
+      <span class="search-icon" aria-hidden="true"></span>
+      <input id="search" type="search" autocomplete="off" placeholder="搜索名称、型号、材质或尺寸" aria-label="搜索家具">
+      <button id="clear" type="button" aria-label="清空搜索" hidden>×</button>
+    </div>
+    <section aria-labelledby="category-title" class="category-section">
+      <div class="section-heading"><h2 id="category-title">产品分类</h2><button id="all" type="button" class="all-button" aria-pressed="true">全部产品 <span aria-hidden="true">›</span></button></div>
+      <div id="categories" class="categories" aria-label="产品分类"></div>
+    </section>
+    <section class="product-section" aria-labelledby="products-title">
+      <div class="section-heading"><h2 id="products-title">全部产品</h2><span id="count" class="count" aria-live="polite"></span></div>
+      <p id="sample-note" class="sample-note" hidden>当前为示例产品，正式素材将在后台上传后更新。</p>
+      <div id="status" class="status" role="status">正在加载产品…</div>
+      <div id="products" class="products"></div>
+    </section>
+    <footer>家具产品目录 · 选品画册</footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <article class="detail-panel">
+      <button type="button" id="close" class="close" aria-label="关闭产品详情">×</button>
+      <div id="detail-content"></div>
+    </article>
+  </dialog>
+</body>
+</html>
